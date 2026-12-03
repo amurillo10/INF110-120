@@ -1,0 +1,499 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Anitzia Murillo's personal portfolio showcasing psychology, informatics, research, teaching, and student leadership.">
+
+    <title>Anitzia Murillo | Personal Portfolio</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="site-header">
+
+        <div class="container">
+
+            <h1>Anitzia Murillo</h1>
+
+            <p class="header-subtitle">
+                Psychology Major | Informatics Minor
+            </p>
+
+            <nav aria-label="Main navigation">
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About Me</a></li>
+                    <li><a href="#experience">Experience</a></li>
+                    <li><a href="#work">My Work</a></li>
+                    <li><a href="#certifications">Certifications</a></li>
+                    <li><a href="#resume">Résumé</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+
+        </div>
+
+    </header>
+
+
+    <main class="container">
+
+        <!-- 1. HOME -->
+        <section id="home" class="section home-section">
+
+            <div class="home-content">
+
+                <div class="home-text">
+
+                    <p class="subtitle">WELCOME TO MY PORTFOLIO</p>
+
+                    <h2>Psychology, Human Behavior & Informatics</h2>
+
+                    <p class="home-description">
+                        Interested in Mental Health, Human Behavior,
+                        Research & Student Development.
+                    </p>
+
+                    <p>
+                        Exploring the connection between people,
+                        information, and opportunities for growth.
+                    </p>
+
+                    <a href="#work" class="main-button">
+                        Explore My Work
+                    </a>
+
+                </div>
+
+                <div class="profile-image">
+
+                    <img src="image.jpg"
+                         alt="Professional headshot of Anitzia Murillo">
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- 2. ABOUT ME -->
+        <section id="about" class="section">
+
+            <p class="section-label">GET TO KNOW ME</p>
+
+            <h2>About Me</h2>
+
+            <p>
+                I am a Psychology student at Dominican University
+                with a minor in Informatics and a strong interest
+                in mental health, human behavior, and personal
+                development.
+            </p>
+
+            <p>
+                My experiences in mentorship, teaching, and student
+                leadership have helped me develop communication,
+                problem-solving, collaboration, and interpersonal
+                skills while deepening my understanding of people's
+                diverse needs and experiences.
+            </p>
+
+            <p>
+                Through my experience as a Teaching Assistant for
+                Behavioral Research and Statistics, I have supported
+                students in understanding statistical concepts,
+                research projects, and data analysis. I have also
+                helped develop study materials and workshops
+                to support student learning.
+            </p>
+
+            <p>
+                As a Peer LEADer at Dominican University, I mentor
+                students and help them navigate their academic
+                journeys. Beyond individual meetings, I create
+                resources and presentations that help students
+                understand registration, explore academic planning
+                tools, and feel more prepared to make informed
+                decisions about their education.
+            </p>
+
+            <p>
+                My experience as a Student Trustee has also allowed
+                me to bring student perspectives into university
+                discussions and learn more about institutional
+                leadership and decision-making.
+            </p>
+
+            <p>
+                I hope to continue applying my knowledge and skills
+                across different professional settings, gaining
+                experience, and contributing to work that supports
+                individual well-being and positive growth.
+            </p>
+
+            <h3>Areas of Interest & Skills</h3>
+
+            <ul class="skills-list">
+                <li>Psychology</li>
+                <li>Mental Health</li>
+                <li>Human Behavior</li>
+                <li>Research</li>
+                <li>Data Analysis</li>
+                <li>Student Development</li>
+                <li>Leadership</li>
+                <li>Teaching & Mentorship</li>
+                <li>Communication</li>
+                <li>Collaboration</li>
+                <li>Information Organization</li>
+                <li>Spanish & English</li>
+            </ul>
+
+        </section>
+
+
+        <!-- 3. LEADERSHIP AND EXPERIENCE -->
+        <section id="experience" class="section">
+
+            <p class="section-label">WHAT I DO</p>
+
+            <h2>Leadership & Experience</h2>
+
+            <p>
+                My experiences at Dominican University have allowed
+                me to develop skills in teaching, mentorship,
+                student engagement, and leadership.
+            </p>
+
+            <article class="experience-card">
+
+                <h3>Teaching Assistant – PSYC 290</h3>
+
+                <p class="experience-date">
+                    Dominican University
+                </p>
+
+                <p>
+                    Support students in Behavioral Research and
+                    Statistics through workshops, study materials,
+                    practice problems, and exam preparation.
+                    Help students understand statistical concepts,
+                    research projects, and data analysis.
+                </p>
+
+                <p>
+                    This experience has strengthened my ability
+                    to explain information, communicate with
+                    students, and support different learning needs.
+                </p>
+
+                <p><strong>Skills:</strong> Teaching, Research,
+                    Statistics, Communication and Leadership.</p>
+
+            </article>
+
+
+            <article class="experience-card">
+
+                <h3>Peer LEADer</h3>
+
+                <p class="experience-date">
+                    Dominican University
+                </p>
+
+                <p>
+                    Mentor students and support their academic
+                    and personal development. Help students
+                    navigate academic planning, degree audits,
+                    course selection, and registration.
+                </p>
+
+                <p>
+                    Create presentations and resources that allow
+                    students to review important information
+                    independently and feel more confident
+                    preparing for registration.
+                </p>
+
+                <p><strong>Skills:</strong> Mentorship, Student
+                    Development, Communication and Collaboration.</p>
+
+            </article>
+
+
+            <article class="experience-card">
+
+                <h3>Student Trustee</h3>
+
+                <p class="experience-date">
+                    Dominican University
+                </p>
+
+                <p>
+                    Participate in university board discussions
+                    and bring student perspectives to conversations
+                    about campus experiences, student needs,
+                    and university initiatives.
+                </p>
+
+                <p>
+                    Gain experience in institutional leadership,
+                    university planning, collaboration,
+                    and decision-making.
+                </p>
+
+                <p><strong>Skills:</strong> Leadership, Student
+                    Advocacy, Critical Thinking and Collaboration.</p>
+
+            </article>
+
+        </section>
+
+
+        <!-- 4. PROJECTS AND SELECTED WORK -->
+        <section id="work" class="section">
+
+            <p class="section-label">MY ACADEMIC WORK</p>
+
+            <h2>Projects & Selected Work</h2>
+
+            <p>
+                These projects highlight my academic experiences,
+                research interests, and work supporting student
+                learning and development.
+            </p>
+
+
+            <!-- PROJECT ONE -->
+            <article class="project-card">
+
+                <p class="project-category">BEHAVIORAL RESEARCH</p>
+
+                <h3>Perceptions on Popularity</h3>
+
+                <p>
+                    <strong>Course:</strong>
+                    PSYC 290 – Behavioral Research and Statistics
+                </p>
+
+                <p>
+                    This group research project explored how
+                    Instagram profile popularity and implied
+                    gender influence people's perceptions
+                    of others.
+                </p>
+
+                <p>
+                    I collaborated with my research group to
+                    develop and present a behavioral research
+                    project, examine data, interpret findings,
+                    and communicate our results.
+                </p>
+
+                <p>
+                    This project demonstrates my interest in
+                    psychological research, research design,
+                    data interpretation, and understanding
+                    human behavior.
+                </p>
+
+                <p><strong>Skills:</strong> Research Design,
+                    Data Analysis, Statistics and Collaboration.</p>
+
+                <a href="Perceived%20Popularity%20(1).pptx"
+                   target="_blank" rel="noopener">
+                    View Research Presentation (PowerPoint)
+                </a>
+
+            </article>
+
+
+            <!-- PROJECT TWO -->
+            <article class="project-card">
+
+                <p class="project-category">STUDENT DEVELOPMENT</p>
+
+                <h3>Spring Registration Guide</h3>
+
+                <p>
+                    <strong>Role:</strong> Peer LEADer
+                </p>
+
+                <p>
+                    Created a Spring Registration presentation
+                    to help Dominican University students prepare
+                    for course registration. The presentation
+                    organizes important registration information,
+                    academic planning resources, and reminders.
+                </p>
+
+                <p>
+                    This resource gives students information
+                    they can review independently and helps
+                    them feel more prepared to make informed
+                    decisions about their schedules.
+                </p>
+
+                <p><strong>Skills:</strong> Leadership,
+                    Communication, Resource Development
+                    and Information Organization.</p>
+
+                <a href="SpringRegistration.pdf"
+                   target="_blank" rel="noopener">
+                    View Spring Registration Guide (PDF)
+                </a>
+
+            </article>
+
+
+            <!-- PROJECT THREE -->
+            <article class="project-card">
+
+                <p class="project-category">TEACHING & LEARNING</p>
+
+                <h3>Behavioral Statistics Study Resources</h3>
+
+                <p>
+                    <strong>Role:</strong> Teaching Assistant
+                </p>
+
+                <p>
+                    As a Teaching Assistant, I help students
+                    understand behavioral research and
+                    statistical concepts through explanations,
+                    workshops, and study materials.
+                </p>
+
+                <p>
+                    This experience demonstrates my ability
+                    to organize information, explain academic
+                    concepts, and support different learning needs.
+                </p>
+
+                <p><strong>Skills:</strong> Teaching,
+                    Statistics, Communication and Mentorship.</p>
+
+                <p>
+                    Additional examples of teaching materials
+                    can be added to this portfolio as a PDF.
+                </p>
+
+            </article>
+
+        </section>
+
+
+        <!-- 5. CERTIFICATIONS -->
+        <section id="certifications" class="section">
+
+            <p class="section-label">CONTINUOUS LEARNING</p>
+
+            <h2>Certifications & Training</h2>
+
+            <article class="experience-card">
+
+                <h3>CITI Program – Human Subjects Research</h3>
+
+                <p>
+                    Completed training in Social and Behavioral
+                    Research, covering research ethics,
+                    informed consent, participant privacy,
+                    confidentiality, and responsible research.
+                </p>
+
+                <p><strong>Skills:</strong> Research Ethics,
+                    Participant Privacy and Responsible Research.</p>
+
+                <a href="citiCompletionCertificate.pdf"
+                   target="_blank" rel="noopener">
+                    View CITI Completion Certificate (PDF)
+                </a>
+
+            </article>
+
+        </section>
+
+
+        <!-- 6. RESUME -->
+        <section id="resume" class="section resume-section">
+
+            <p class="section-label">PROFESSIONAL BACKGROUND</p>
+
+            <h2>My Résumé</h2>
+
+            <p>
+                My résumé provides an overview of my educational
+                background, professional experiences, leadership
+                roles, and skills.
+            </p>
+
+            <a href="-%20Anitzia%20Murillo%20-%20Resume%20-%20(1).pdf"
+               target="_blank" rel="noopener"
+               class="main-button">
+                View My Résumé (PDF)
+            </a>
+
+        </section>
+
+
+        <!-- 7. CONTACT -->
+        <section id="contact" class="section contact-section">
+
+            <p class="section-label">LET'S CONNECT</p>
+
+            <h2>Contact Me</h2>
+
+            <p>
+                I welcome opportunities to connect, collaborate,
+                learn, and continue growing professionally.
+            </p>
+
+            <p>
+                <strong>Email:</strong>
+
+                <a href="mailto:anitziamm@outlook.com">
+                    anitziamm@outlook.com
+                </a>
+            </p>
+
+            <p>
+                <strong>LinkedIn:</strong>
+
+                <a href="https://www.linkedin.com/in/anitzia-murillo-253274326/"
+                   target="_blank" rel="noopener">
+                    Visit My LinkedIn Profile
+                </a>
+            </p>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+
+        <div class="container">
+
+            <h3>Anitzia Murillo</h3>
+
+            <p>
+                Psychology | Informatics | Research |
+                Student Development
+            </p>
+
+            <p>&copy; 2026 Anitzia Murillo</p>
+
+        </div>
+
+    </footer>
+
+</body>
+</html>
