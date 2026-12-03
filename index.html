@@ -3,35 +3,36 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="The personal portfolio of Anitzia Murillo, Psychology major and Informatics minor at Dominican University.">
+    <meta name="description" content="Anitzia Murillo's personal portfolio showcasing psychology, informatics, research, and student leadership.">
     <title>Anitzia Murillo | Personal Portfolio</title>
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-    <!-- NAVIGATION -->
-    <header class="header">
-        <nav class="navbar">
-            <a href="#home" class="logo">AM.</a>
+    <!-- HEADER AND NAVIGATION -->
+    <header class="site-header">
+        <div class="header-inner">
+            <a href="#home" class="logo">AM<span>.</span></a>
 
-            <div class="nav-links">
+            <nav class="navigation">
+                <a href="#home">Home</a>
                 <a href="#about">About</a>
                 <a href="#experience">Experience</a>
                 <a href="#work">My Work</a>
                 <a href="#certifications">Certification</a>
                 <a href="#resume">Résumé</a>
                 <a href="#contact">Contact</a>
-            </div>
-        </nav>
+            </nav>
+        </div>
     </header>
 
-    <main>
+    <main class="page-container">
 
         <!-- HOME -->
-        <section id="home" class="hero">
-            <div class="hero-content">
-                <p class="eyebrow">WELCOME TO MY PORTFOLIO</p>
+        <section id="home" class="hero section-box">
+            <div class="hero-text">
+                <span class="section-label">WELCOME TO MY PORTFOLIO</span>
 
                 <h1>Anitzia <span>Murillo</span></h1>
 
@@ -41,88 +42,108 @@
                     Research & Student Development
                 </h2>
 
-                <p class="hero-description">
+                <p>
                     Exploring the connection between people, technology,
                     learning, and personal growth.
                 </p>
 
-                <div class="hero-buttons">
-                    <a href="#work" class="button button-primary">Explore My Work</a>
-                    <a href="#contact" class="button button-outline">Get in Touch</a>
+                <div class="button-group">
+                    <a href="#work" class="button button-primary">
+                        Explore My Work
+                    </a>
+                    <a href="#contact" class="button button-secondary">
+                        Contact Me
+                    </a>
                 </div>
             </div>
 
-            <div class="hero-image">
+            <div class="hero-photo">
                 <img src="image.jpg" alt="Professional headshot of Anitzia Murillo">
             </div>
         </section>
 
         <!-- ABOUT -->
-        <section id="about" class="section about-section">
-            <div class="section-heading">
-                <p class="eyebrow">GET TO KNOW ME</p>
+        <section id="about" class="content-section">
+            <div class="section-title">
+                <span class="section-label">GET TO KNOW ME</span>
                 <h2>About Me</h2>
+                <p>A little about my background, interests, and goals.</p>
             </div>
 
-            <div class="about-content">
-                <p>
-                    I am a Psychology student at Dominican University with
-                    a minor in Informatics and a strong interest in mental
-                    health, human behavior, and personal development.
-                </p>
+            <div class="about-grid">
+                <article class="content-card about-main">
+                    <h3>My Background</h3>
 
-                <p>
-                    My experiences in mentorship, teaching, and student
-                    leadership have helped me develop communication,
-                    problem-solving, collaboration, and interpersonal skills
-                    while deepening my understanding of people's diverse
-                    needs and experiences.
-                </p>
+                    <p>
+                        I am a Psychology student at Dominican University
+                        with a minor in Informatics and a strong interest in
+                        mental health, human behavior, and personal development.
+                    </p>
 
-                <p>
-                    Through my work as a Peer LEADer, I enjoy helping students
-                    navigate their academic experiences, access resources,
-                    and feel more confident about their educational goals.
-                    My academic interests also include research, understanding
-                    human behavior, and exploring how information and
-                    technology can support people.
-                </p>
+                    <p>
+                        My experiences in mentorship, teaching, and student
+                        leadership have helped me develop communication,
+                        problem-solving, collaboration, and interpersonal
+                        skills while deepening my understanding of people's
+                        diverse needs and experiences.
+                    </p>
 
-                <p>
-                    I hope to continue applying my knowledge and skills across
-                    different professional settings, gaining experience,
-                    and contributing to work that supports individual
-                    well-being and positive growth.
-                </p>
-            </div>
+                    <p>
+                        Through my work as a Peer LEADer, I enjoy helping
+                        students navigate their academic experiences, access
+                        resources, and feel more confident about their
+                        educational goals.
+                    </p>
 
-            <div class="interest-tags">
-                <span>Psychology</span>
-                <span>Mental Health</span>
-                <span>Research</span>
-                <span>Informatics</span>
-                <span>Student Development</span>
-                <span>Mentorship</span>
+                    <p>
+                        I hope to continue applying my knowledge and skills
+                        across different professional settings, gaining
+                        experience, and contributing to work that supports
+                        individual well-being and positive growth.
+                    </p>
+                </article>
+
+                <aside class="content-card about-side">
+                    <h3>Areas of Interest</h3>
+
+                    <ul class="interest-list">
+                        <li>Psychology & Human Behavior</li>
+                        <li>Mental Health & Well-being</li>
+                        <li>Research & Data</li>
+                        <li>Informatics & Technology</li>
+                        <li>Student Development</li>
+                        <li>Mentorship & Education</li>
+                    </ul>
+
+                    <div class="small-highlight">
+                        <span class="highlight-title">Education</span>
+                        <strong>Dominican University</strong>
+                        <span>Psychology Major</span>
+                        <span>Informatics Minor</span>
+                    </div>
+                </aside>
             </div>
         </section>
 
         <!-- EXPERIENCE -->
-        <section id="experience" class="section experience-section">
-            <div class="section-heading">
-                <p class="eyebrow">WHAT I DO</p>
+        <section id="experience" class="content-section shaded-section">
+            <div class="section-title">
+                <span class="section-label">MY BACKGROUND</span>
                 <h2>Experience & Leadership</h2>
-                <p class="section-intro">
-                    Experiences that have helped me grow academically,
-                    professionally, and personally.
+                <p>
+                    Experiences that have helped me develop professionally
+                    and contribute to my university community.
                 </p>
             </div>
 
-            <div class="card-grid">
+            <div class="three-column-grid">
 
-                <article class="info-card">
-                    <div class="card-number">01</div>
+                <article class="content-card experience-card">
+                    <span class="card-number">01</span>
+                    <span class="card-type">STUDENT SUPPORT</span>
                     <h3>Peer LEADer</h3>
-                    <p class="card-subtitle">Dominican University</p>
+                    <h4>Dominican University</h4>
+
                     <p>
                         I support fellow students as they navigate their
                         academic journeys. This includes helping students
@@ -130,61 +151,77 @@
                         prepare for registration, and connect with campus
                         resources.
                     </p>
-                    <p class="skill-label">Skills: Mentorship · Communication · Leadership</p>
+
+                    <div class="card-footer">
+                        Mentorship · Communication · Leadership
+                    </div>
                 </article>
 
-                <article class="info-card">
-                    <div class="card-number">02</div>
+                <article class="content-card experience-card">
+                    <span class="card-number">02</span>
+                    <span class="card-type">ACADEMIC SUPPORT</span>
                     <h3>Teaching Assistant</h3>
-                    <p class="card-subtitle">Psychology Department</p>
+                    <h4>Psychology Department</h4>
+
                     <p>
                         My experience supporting psychology coursework has
                         strengthened my interest in teaching, research,
                         and helping students understand academic material.
-                        It has also allowed me to develop organization,
-                        communication, and collaboration skills.
+                        It has also allowed me to develop organization and
+                        communication skills.
                     </p>
-                    <p class="skill-label">Skills: Research · Organization · Collaboration</p>
+
+                    <div class="card-footer">
+                        Research · Organization · Collaboration
+                    </div>
                 </article>
 
-                <article class="info-card">
-                    <div class="card-number">03</div>
+                <article class="content-card experience-card">
+                    <span class="card-number">03</span>
+                    <span class="card-type">CAMPUS INVOLVEMENT</span>
                     <h3>Student Leadership</h3>
-                    <p class="card-subtitle">Dominican University</p>
+                    <h4>Dominican University</h4>
+
                     <p>
                         Through student leadership opportunities, I have
                         gained a greater appreciation for student voices,
                         campus involvement, and creating a welcoming
                         university community.
                     </p>
-                    <p class="skill-label">Skills: Advocacy · Teamwork · Problem-solving</p>
+
+                    <div class="card-footer">
+                        Advocacy · Teamwork · Problem-solving
+                    </div>
                 </article>
 
             </div>
         </section>
 
         <!-- MY WORK -->
-        <section id="work" class="section work-section">
-            <div class="section-heading">
-                <p class="eyebrow">SELECTED PROJECTS</p>
+        <section id="work" class="content-section">
+            <div class="section-title">
+                <span class="section-label">SELECTED PROJECTS</span>
                 <h2>My Work</h2>
-                <p class="section-intro">
-                    A collection of academic projects and resources that
-                    reflect my interests in psychology, research, and
-                    student support.
+                <p>
+                    Academic projects and resources that reflect my interests
+                    in psychology, research, and student support.
                 </p>
             </div>
 
-            <div class="card-grid">
+            <div class="three-column-grid">
 
                 <!-- PROJECT 1 -->
-                <article class="project-card">
-                    <div class="project-top">
-                        <span class="project-category">RESEARCH PROJECT</span>
+                <article class="content-card project-card">
+                    <div class="project-heading">
                         <span class="project-number">01</span>
+                        <span class="project-type">RESEARCH PROJECT</span>
                     </div>
 
                     <h3>Perceived Popularity</h3>
+
+                    <p class="project-course">
+                        Behavioral Research and Statistics
+                    </p>
 
                     <p>
                         This group research project was completed as part
@@ -195,25 +232,31 @@
                         perceptions of popularity.
                     </p>
 
-                    <p class="skill-label">
-                        Skills: Research · Data Interpretation · Presentation
-                    </p>
+                    <div class="skill-tags">
+                        <span>Research</span>
+                        <span>Data Interpretation</span>
+                        <span>Presentation</span>
+                    </div>
 
-                    <a class="text-link"
+                    <a class="card-link"
                        href="Perceived%20Popularity%20(1).pptx"
                        target="_blank" rel="noopener">
-                        View Research Presentation →
+                        View Presentation →
                     </a>
                 </article>
 
                 <!-- PROJECT 2 -->
-                <article class="project-card">
-                    <div class="project-top">
-                        <span class="project-category">STUDENT RESOURCE</span>
+                <article class="content-card project-card">
+                    <div class="project-heading">
                         <span class="project-number">02</span>
+                        <span class="project-type">STUDENT RESOURCE</span>
                     </div>
 
                     <h3>Spring Registration Resource</h3>
+
+                    <p class="project-course">
+                        Peer LEADer Experience
+                    </p>
 
                     <p>
                         Created as part of my Peer LEADer experience, this
@@ -223,39 +266,47 @@
                         independently and make informed academic decisions.
                     </p>
 
-                    <p class="skill-label">
-                        Skills: Communication · Resource Development · Student Support
-                    </p>
+                    <div class="skill-tags">
+                        <span>Communication</span>
+                        <span>Resource Development</span>
+                        <span>Student Support</span>
+                    </div>
 
-                    <a class="text-link"
+                    <a class="card-link"
                        href="SpringRegistration.pdf"
                        target="_blank" rel="noopener">
-                        View Registration Resource →
+                        View Resource →
                     </a>
                 </article>
 
                 <!-- PROJECT 3 -->
-                <article class="project-card">
-                    <div class="project-top">
-                        <span class="project-category">RESEARCH CERTIFICATION</span>
+                <article class="content-card project-card">
+                    <div class="project-heading">
                         <span class="project-number">03</span>
+                        <span class="project-type">RESEARCH TRAINING</span>
                     </div>
 
                     <h3>Human Subjects Research</h3>
 
+                    <p class="project-course">
+                        CITI Program · Dominican University
+                    </p>
+
                     <p>
                         Completed the CITI Program Human Subjects Research
                         Basic Course through Dominican University. This
-                        training covered the research curriculum for
-                        Group 1 Social & Behavioral Researchers and supports
-                        my academic interest in ethical research practices.
+                        training was designed for Group 1 Social & Behavioral
+                        Researchers and supports my academic interest in
+                        ethical research practices.
                     </p>
 
-                    <p class="skill-label">
-                        Skills: Research Ethics · Social & Behavioral Research
-                    </p>
+                    <div class="skill-tags">
+                        <span>Research Ethics</span>
+                        <span>Social Research</span>
+                        <span>Behavioral Research</span>
+                    </div>
 
-                    <a class="text-link"
+                    <a class="card-link"
                        href="citiCompletionCertificate.pdf"
                        target="_blank" rel="noopener">
                         View Certificate →
@@ -265,24 +316,33 @@
             </div>
         </section>
 
-        <!-- CERTIFICATIONS -->
-        <section id="certifications" class="section certification-section">
-            <div class="section-heading">
-                <p class="eyebrow">CONTINUED LEARNING</p>
+        <!-- CERTIFICATION DETAILS -->
+        <section id="certifications" class="content-section shaded-section">
+            <div class="section-title">
+                <span class="section-label">CONTINUED LEARNING</span>
                 <h2>Certification</h2>
+                <p>
+                    Training that supports my academic and professional
+                    development.
+                </p>
             </div>
 
-            <div class="certification-card">
-                <div>
-                    <p class="project-category">CITI PROGRAM</p>
+            <article class="content-card certificate-box">
+                <div class="certificate-icon">✓</div>
+
+                <div class="certificate-details">
+                    <span class="card-type">CITI PROGRAM</span>
                     <h3>Human Subjects Research</h3>
                     <p>
-                        Group 1: Social & Behavioral Researchers —
-                        Basic Course
+                        Group 1: Social & Behavioral Researchers
                     </p>
-                    <p class="certificate-date">
-                        Completed October 3, 2025 · Expires October 3, 2027
+                    <p>
+                        Basic Course · Dominican University
                     </p>
+                    <div class="certificate-dates">
+                        <span><strong>Completed:</strong> October 3, 2025</span>
+                        <span><strong>Expiration:</strong> October 3, 2027</span>
+                    </div>
                 </div>
 
                 <a class="button button-primary"
@@ -290,20 +350,27 @@
                    target="_blank" rel="noopener">
                     View Certificate
                 </a>
-            </div>
+            </article>
         </section>
 
         <!-- RESUME -->
-        <section id="resume" class="section resume-section">
-            <div class="resume-content">
-                <p class="eyebrow">MY PROFESSIONAL BACKGROUND</p>
+        <section id="resume" class="content-section">
+            <div class="section-title">
+                <span class="section-label">PROFESSIONAL BACKGROUND</span>
                 <h2>Résumé</h2>
-
                 <p>
-                    Explore my résumé for more information about my
-                    education, experience, skills, and professional
-                    background.
+                    Learn more about my education, experience, and skills.
                 </p>
+            </div>
+
+            <div class="content-card resume-box">
+                <div>
+                    <h3>My Résumé</h3>
+                    <p>
+                        View my résumé for a more detailed overview of my
+                        academic background, experiences, and qualifications.
+                    </p>
+                </div>
 
                 <a class="button button-primary"
                    href="-%20Anitzia%20Murillo%20-%20Resume%20-%20(1).pdf"
@@ -314,26 +381,31 @@
         </section>
 
         <!-- CONTACT -->
-        <section id="contact" class="section contact-section">
-            <div class="section-heading">
-                <p class="eyebrow">LET'S CONNECT</p>
+        <section id="contact" class="content-section shaded-section">
+            <div class="section-title">
+                <span class="section-label">LET'S CONNECT</span>
                 <h2>Contact</h2>
-                <p class="section-intro">
-                    I welcome opportunities to connect, learn, and
-                    collaborate.
+                <p>
+                    I welcome opportunities to connect, learn, and collaborate.
                 </p>
             </div>
 
-            <div class="contact-links">
-                <a href="https://www.linkedin.com/in/anitzia-murillo-253274326/"
+            <div class="contact-grid">
+                <a class="content-card contact-card"
+                   href="https://www.linkedin.com/in/anitzia-murillo-253274326/"
                    target="_blank" rel="noopener">
-                    <span>LinkedIn</span>
-                    <span>View my professional profile →</span>
+                    <span class="contact-label">PROFESSIONAL PROFILE</span>
+                    <h3>LinkedIn</h3>
+                    <p>Connect with me and explore my professional background.</p>
+                    <span class="card-link">Visit LinkedIn →</span>
                 </a>
 
-                <a href="mailto:YOUR-PROFESSIONAL-EMAIL@example.com">
-                    <span>Email</span>
-                    <span>Send me a message →</span>
+                <a class="content-card contact-card"
+                   href="mailto:YOUR-PROFESSIONAL-EMAIL@example.com">
+                    <span class="contact-label">GET IN TOUCH</span>
+                    <h3>Email</h3>
+                    <p>Feel free to reach out with questions or opportunities.</p>
+                    <span class="card-link">Send an Email →</span>
                 </a>
             </div>
         </section>
@@ -341,9 +413,9 @@
     </main>
 
     <!-- FOOTER -->
-    <footer class="footer">
+    <footer class="site-footer">
         <p>© 2026 Anitzia Murillo. All rights reserved.</p>
-        <a href="#home">Back to top ↑</a>
+        <a href="#home">Back to Top ↑</a>
     </footer>
 
 </body>
