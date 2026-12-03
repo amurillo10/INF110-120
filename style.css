@@ -502,23 +502,28 @@ p {
     margin: 10px 0 0;
 }
 
+
 /* CONTACT */
 
 .contact-grid {
     display: grid;
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: repeat(3, 1fr);
     gap: 22px;
-    max-width: 850px;
+    max-width: 1050px;
     margin: auto;
 }
 
 .contact-card {
-    display: block;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    min-height: 250px;
     transition: 0.25s;
 }
 
 .contact-card:hover {
     border-color: var(--blue);
+    background: var(--white);
 }
 
 .contact-label {
@@ -530,6 +535,25 @@ p {
 
 .contact-card h3 {
     margin: 12px 0;
+}
+
+.contact-card p {
+    color: var(--muted);
+    flex-grow: 1;
+}
+
+/* TABLET AND MOBILE CONTACT */
+
+@media (max-width: 950px) {
+    .contact-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 650px) {
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
 }
 
 /* FOOTER */
